@@ -1,0 +1,33 @@
+# === SECRETS & CLIENT ENV (NEVER COMMIT REAL VALUES!) ===
+.env
+.env.*
+env/*.json
+!env/*.example.json
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+android/key.properties
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+secrets/
+
+# === FLUTTER / DART ===
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.g.dart
+*.freezed.dart
+debug-info/
+*.symbols
+
+# === IDE & OS ===
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

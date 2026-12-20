@@ -1,0 +1,9 @@
+{
+  "APP_ENV": "prod",
+  "SUPABASE_URL": "https://YOUR_PROD_PROJECT_REF.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_REPLACE_WITH_PROD_KEY",
+  "CDN_BASE_URL": "https://cdn.yourdomain.com/daily-meow/v1",
+  "POSTHOG_API_KEY": "phc_REPLACE_WITH_PROD_KEY",
+  "POSTHOG_HOST": "https://us.i.posthog.com",
+  "SENTRY_DSN": "https://REPLACE_WITH_PROD_DSN@sentry.io/0"
+}
